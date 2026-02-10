@@ -1,0 +1,11 @@
+Tailwind - CSS Framework
+
+-Resolves huge CSS files
+-Class name confusions
+-overwriting issues are solved
+-Follows Utility First CSS
+
+
+cdn link
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
